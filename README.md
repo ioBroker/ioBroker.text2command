@@ -268,6 +268,7 @@ If activated so by every command (no matter if the request came via state or sen
 ### **WORK IN PROGRESS**
 * (@GermanBluefox) Blinds command finds enum.functions with all supported names (e.g. rollladen, shutter), not only blinds (#264)
 * (@GermanBluefox) Rooms nested in floors (enum subgroups) are now supported by blinds and function rules (#287)
+* (@GermanBluefox) Fixed blank admin page after creating a rule when an unsaved rule was deleted before (#303)
 
 ### 5.0.2 (2026-11-21)
 * (@GermanBluefox) Allowed new line (\n) in the answer texts of rules (#220)
