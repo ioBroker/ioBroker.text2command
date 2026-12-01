@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "text2command",
-    "version": "5.0.2",
+    "version": "5.0.3",
     "news": {
+      "5.0.3": {
+        "en": "Blinds command finds enum.functions with all supported names (e.g. rollladen, shutter), not only blinds (#264)\nRooms nested in floors (enum subgroups) are now supported by blinds and function rules (#287)\nFixed blank admin page after creating a rule when an unsaved rule was deleted before (#303)\nEmpty answer from external processor falls back to rules again; timeout warning only on real timeout (#150, #439)\nFixed clearing of object IDs in rule editor (#286)\nAnswers formatted for Telegram (HTML, Markdown, MarkdownV2) are no longer split at \"/\" (#104)",
+        "de": "Der Rollladen-Befehl findet enum.functions jetzt unter allen unterstützten Namen (z. B. rollladen, shutter), nicht nur unter blinds (#264)\nRäume, die in Etagen verschachtelt sind (Enum-Untergruppen), werden jetzt von den Regeln für Rollläden und Funktionen gefunden (#287)\nLeere Admin-Seite nach dem Anlegen einer Regel behoben, wenn vorher eine ungespeicherte Regel gelöscht wurde (#303)\nBei leerer Antwort des externen Prozessors werden wieder die Regeln verwendet; Timeout-Warnung nur noch bei echtem Timeout (#150, #439)\nLöschen von Objekt-IDs im Regeleditor behoben (#286)\nFür Telegram formatierte Antworten (HTML, Markdown, MarkdownV2) werden nicht mehr an \"/\" aufgeteilt (#104)",
+        "ru": "Команда для жалюзи находит enum.functions под всеми поддерживаемыми именами (например, rollladen, shutter), а не только blinds (#264)\nКомнаты, вложенные в этажи (подгруппы перечислений), теперь поддерживаются правилами для жалюзи и функций (#287)\nИсправлена пустая страница администратора после создания правила, если перед этим было удалено несохранённое правило (#303)\nПри пустом ответе внешнего обработчика снова используются правила; предупреждение о тайм-ауте выводится только при реальном тайм-ауте (#150, #439)\nИсправлено удаление ID объектов в редакторе правил (#286)\nОтветы, отформатированные для Telegram (HTML, Markdown, MarkdownV2), больше не разделяются по символу \"/\" (#104)",
+        "pt": "O comando de persianas encontra enum.functions com todos os nomes suportados (p. ex. rollladen, shutter), não apenas blinds (#264)\nDivisões aninhadas em pisos (subgrupos de enum) são agora suportadas pelas regras de persianas e de funções (#287)\nCorrigida a página de administração em branco após criar uma regra, quando antes tinha sido eliminada uma regra não guardada (#303)\nUma resposta vazia do processador externo volta a ser tratada pelas regras; o aviso de tempo limite só aparece num tempo limite real (#150, #439)\nCorrigida a remoção de IDs de objetos no editor de regras (#286)\nRespostas formatadas para o Telegram (HTML, Markdown, MarkdownV2) já não são divididas em \"/\" (#104)",
+        "nl": "De rolluikopdracht vindt enum.functions onder alle ondersteunde namen (bijv. rollladen, shutter), niet alleen blinds (#264)\nKamers die in verdiepingen zijn genest (enum-subgroepen) worden nu ondersteund door de regels voor rolluiken en functies (#287)\nLege beheerpagina opgelost na het aanmaken van een regel, als eerder een niet-opgeslagen regel was verwijderd (#303)\nBij een leeg antwoord van de externe processor worden weer de regels gebruikt; time-outwaarschuwing alleen nog bij een echte time-out (#150, #439)\nWissen van object-ID's in de regeleditor opgelost (#286)\nVoor Telegram opgemaakte antwoorden (HTML, Markdown, MarkdownV2) worden niet meer bij \"/\" gesplitst (#104)",
+        "fr": "La commande des volets trouve enum.functions sous tous les noms pris en charge (p. ex. rollladen, shutter), pas seulement blinds (#264)\nLes pièces imbriquées dans des étages (sous-groupes d'énumération) sont désormais prises en charge par les règles des volets et des fonctions (#287)\nCorrection de la page d'administration vide après la création d'une règle, lorsqu'une règle non enregistrée avait été supprimée auparavant (#303)\nUne réponse vide du processeur externe renvoie de nouveau aux règles ; l'avertissement de délai d'attente n'apparaît qu'en cas de vrai dépassement (#150, #439)\nCorrection de l'effacement des ID d'objets dans l'éditeur de règles (#286)\nLes réponses formatées pour Telegram (HTML, Markdown, MarkdownV2) ne sont plus découpées au caractère \"/\" (#104)",
+        "it": "Il comando per le tapparelle trova enum.functions con tutti i nomi supportati (ad es. rollladen, shutter), non solo blinds (#264)\nLe stanze annidate nei piani (sottogruppi di enum) sono ora supportate dalle regole per tapparelle e funzioni (#287)\nCorretta la pagina di amministrazione vuota dopo la creazione di una regola, se prima era stata eliminata una regola non salvata (#303)\nCon una risposta vuota del processore esterno vengono di nuovo usate le regole; l'avviso di timeout compare solo in caso di timeout reale (#150, #439)\nCorretta la cancellazione degli ID oggetto nell'editor delle regole (#286)\nLe risposte formattate per Telegram (HTML, Markdown, MarkdownV2) non vengono più divise in corrispondenza di \"/\" (#104)",
+        "es": "El comando de persianas encuentra enum.functions con todos los nombres admitidos (p. ej. rollladen, shutter), no solo blinds (#264)\nLas habitaciones anidadas en plantas (subgrupos de enum) ahora son compatibles con las reglas de persianas y de funciones (#287)\nCorregida la página de administración en blanco tras crear una regla, cuando antes se había eliminado una regla sin guardar (#303)\nUna respuesta vacía del procesador externo vuelve a pasar a las reglas; el aviso de tiempo de espera solo aparece con un tiempo de espera real (#150, #439)\nCorregido el borrado de ID de objetos en el editor de reglas (#286)\nLas respuestas con formato para Telegram (HTML, Markdown, MarkdownV2) ya no se dividen en \"/\" (#104)",
+        "pl": "Polecenie rolet znajduje enum.functions pod wszystkimi obsługiwanymi nazwami (np. rollladen, shutter), nie tylko blinds (#264)\nPomieszczenia zagnieżdżone w piętrach (podgrupy enum) są teraz obsługiwane przez reguły rolet i funkcji (#287)\nNaprawiono pustą stronę administracyjną po utworzeniu reguły, gdy wcześniej usunięto niezapisaną regułę (#303)\nPrzy pustej odpowiedzi zewnętrznego procesora ponownie używane są reguły; ostrzeżenie o przekroczeniu czasu pojawia się tylko przy rzeczywistym przekroczeniu czasu (#150, #439)\nNaprawiono usuwanie identyfikatorów obiektów w edytorze reguł (#286)\nOdpowiedzi sformatowane dla Telegrama (HTML, Markdown, MarkdownV2) nie są już dzielone przy znaku \"/\" (#104)",
+        "uk": "Команда для жалюзі знаходить enum.functions під усіма підтримуваними іменами (наприклад, rollladen, shutter), а не лише blinds (#264)\nКімнати, вкладені в поверхи (підгрупи переліків), тепер підтримуються правилами для жалюзі та функцій (#287)\nВиправлено порожню сторінку адміністратора після створення правила, якщо перед цим було видалено незбережене правило (#303)\nЗа порожньої відповіді зовнішнього обробника знову використовуються правила; попередження про тайм-аут з'являється лише за реального тайм-ауту (#150, #439)\nВиправлено видалення ID об'єктів у редакторі правил (#286)\nВідповіді, відформатовані для Telegram (HTML, Markdown, MarkdownV2), більше не розділяються за символом \"/\" (#104)",
+        "zh-cn": "百叶窗命令现在可以按所有支持的名称（例如 rollladen、shutter）查找 enum.functions，而不仅仅是 blinds (#264)\n百叶窗和功能规则现在支持嵌套在楼层中的房间（枚举子组）(#287)\n修复了先删除未保存的规则、再创建规则后管理页面空白的问题 (#303)\n外部处理器返回空答案时会再次交由规则处理；仅在真正超时时才显示超时警告 (#150, #439)\n修复了在规则编辑器中无法清除对象 ID 的问题 (#286)\n为 Telegram 格式化的回复（HTML、Markdown、MarkdownV2）不再按 \"/\" 拆分 (#104)"
+      },
       "5.0.2": {
         "en": "Allowed new line (\\n) in the answer texts of rules (#220)",
         "de": "Zulässige neue Zeile (\\n) im Regeltext (#220)",
@@ -80,19 +93,6 @@
         "pl": "Poprawne połączenie z adminem",
         "uk": "Виправлено посилання від адміністратора",
         "zh-cn": "A. 来自专注的联系"
-      },
-      "3.0.1": {
-        "en": "Corrected many GUI errors",
-        "de": "Viele GUI-Fehler korrigiert",
-        "ru": "Исправлено множество ошибок GUI",
-        "pt": "Corrigido muitos erros GUI",
-        "nl": "Vertaling:",
-        "fr": "Correction de nombreuses erreurs GUI",
-        "it": "Corretto molti errori GUI",
-        "es": "Corregido muchos errores de GUI",
-        "pl": "Poprawka wielu błędów GUI",
-        "uk": "Виправлено багато помилок інтерфейсу",
-        "zh-cn": "纠正许多古伊错误"
       }
     },
     "titleLang": {

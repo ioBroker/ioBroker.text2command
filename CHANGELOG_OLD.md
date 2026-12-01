@@ -1,4 +1,7 @@
 # Older changes
+## 3.0.3 (2023-12-18)
+* (bluefox) Corrected GUI
+
 ## 3.0.2 (2023-02-27)
 * (bluefox) Corrected link from admin
 
