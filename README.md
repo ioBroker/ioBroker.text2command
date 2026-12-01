@@ -118,6 +118,8 @@ You can use patterns in acknowledgements:
 - `{objectId}`: the state of this objectID will be placed here. Actually, it will be the same bindings supported as by [iobroker.vis](https://github.com/ioBroker/ioBroker.vis#bindings-of-objects), except special bindings.
 - `\n`: will be replaced by a line break (e.g. useful for Telegram). E.g. `Line 1\nLine 2`.
 
+Answers formatted for Telegram, which start with `<HTML>` and end with `</HTML>` (the same for `<Markdown>` and `<MarkdownV2>`), are not split into alternatives at `/`. So HTML tags like `</b>` and texts like `2021/2022` can be used, e.g. `<HTML><b>Season 2021/2022</b>\nStart: 11.11.</HTML>`. To randomize such answers, separate complete formatted texts by `/`: `<HTML><b>Done</b></HTML>/<HTML><i>Switched on</i></HTML>`.
+
 The following commands are supported:
 
 ### What time is it?
@@ -271,6 +273,7 @@ If activated so by every command (no matter if the request came via state or sen
 * (@GermanBluefox) Fixed blank admin page after creating a rule when an unsaved rule was deleted before (#303)
 * (@GermanBluefox) Empty answer from external processor falls back to rules again; timeout warning only on real timeout (#150, #439)
 * (@GermanBluefox) Fixed clearing of object IDs in rule editor (#286)
+* (@GermanBluefox) Answers formatted for Telegram (`<HTML>...</HTML>`, `<Markdown>...</Markdown>`, `<MarkdownV2>...</MarkdownV2>`) are no longer split at `/`, so tags like `</b>` work (#104)
 
 ### 5.0.2 (2026-11-21)
 * (@GermanBluefox) Allowed new line (\n) in the answer texts of rules (#220)

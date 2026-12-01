@@ -3,6 +3,27 @@ import { roomsDative } from './rooms';
 import type { AnswerCallback, RuleAck, RuleArgument } from './types';
 
 /**
+ * Formats of the telegram adapter: the whole text must start with `<FORMAT>` and end with `</FORMAT>`
+ */
+const TELEGRAM_FORMATS = ['HTML', 'MarkdownV2', 'Markdown'];
+
+/**
+ * Split the text into the alternatives, which are separated by `/`.
+ * A text formatted for telegram, e.g. `<HTML>...</HTML>`, is only split between complete formatted texts
+ * (`<HTML>A</HTML>/<HTML>B</HTML>`), so `/` in tags like `</b>` or in the text itself is kept.
+ *
+ * @param text text with alternatives
+ */
+function splitAlternatives(text: string): string[] {
+    for (const format of TELEGRAM_FORMATS) {
+        if (text.startsWith(`<${format}>`) && text.endsWith(`</${format}>`)) {
+            return text.split(new RegExp(`(?<=</${format}>)/(?=<${format}>)`));
+        }
+    }
+    return text.split('/');
+}
+
+/**
  * Take one of the alternatives, which are separated by `/`
  *
  * @param arrOrText text with alternatives separated by `/` or an array of alternatives
@@ -14,7 +35,7 @@ export function getRandomPhrase(arrOrText: RuleAck): string {
 
     let alternatives: string[];
     if (typeof arrOrText === 'string') {
-        alternatives = arrOrText.split('/');
+        alternatives = splitAlternatives(arrOrText);
     } else if (Array.isArray(arrOrText)) {
         alternatives = arrOrText;
     } else {
