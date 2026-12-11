@@ -11,6 +11,7 @@ import DrawerComponent from './Drawer';
 import RuleEditor from './RuleEditor';
 import CreateRuleDialog from './CreateRuleDialog';
 import Box from '@mui/material/Box';
+import { clearRuleLink, onRuleLink, readRuleLink } from '../ruleLink';
 
 const styles = {
     layout: {
@@ -93,6 +94,31 @@ class Layout extends PureComponent {
 
         if (this.isMobile) {
             this.setState({ isLeftBarOpen: true });
+        }
+
+        // a link from admin to another rule, while the tab is open
+        this.stopRuleLink = onRuleLink(this.props.instance, ruleId => this.openRuleLink(ruleId));
+    }
+
+    componentWillUnmount() {
+        this.stopRuleLink?.();
+        this.stopRuleLink = null;
+    }
+
+    /**
+     * Selects the rule of a link (e.g. from the tab "Usage" of an object in admin) and removes the link from the address
+     *
+     * @param {string} ruleId ID of the linked rule
+     */
+    openRuleLink(ruleId) {
+        if (!this.state.ready) {
+            // getDataFromConfig() reads the link
+            return;
+        }
+        clearRuleLink();
+        if (this.state.rules.find(rule => rule.id === ruleId)) {
+            this.selectRule(ruleId);
+            setTimeout(() => window.document.getElementsByClassName('rule-selected')[0]?.scrollIntoView(), 50);
         }
     }
 
@@ -440,6 +466,16 @@ class Layout extends PureComponent {
                     };
                 })
                 .filter(rule => rule);
+
+            // a link from admin, e.g. from the tab "Usage" of an object: `#tab-text2command-<instance>/<rule id>`
+            const linkedId = readRuleLink(this.props.instance);
+            if (linkedId) {
+                clearRuleLink();
+                if (currentRules.find(rule => rule.id === linkedId)) {
+                    // keep it selected, also when the rules are read again
+                    localStorage.setItem('selectedRule', linkedId);
+                }
+            }
 
             this.setState({
                 rules: currentRules,

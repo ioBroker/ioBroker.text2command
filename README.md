@@ -267,6 +267,9 @@ If activated so by every command (no matter if the request came via state or sen
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) admin shows where the rules use states (message `getStateUsages`)
+
 ### 5.0.3 (2026-12-01)
 * (@GermanBluefox) Blinds command finds enum.functions with all supported names (e.g. rollladen, shutter), not only blinds (#264)
 * (@GermanBluefox) Rooms nested in floors (enum subgroups) are now supported by blinds and function rules (#287)

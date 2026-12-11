@@ -22,6 +22,7 @@ import {
     userQuery,
 } from './lib/simpleControl';
 import { getRandomPhrase, sayError, sayIDontUnderstand } from './lib/simpleAnswers';
+import { getStateUsages, type StateUsagesAnswer } from './lib/stateUsages';
 import type { AnswerCallback, CommandCallback, ProcessorTask, Text2CommandRule } from './lib/types';
 
 const adapterName: string = (require('../package.json') as { name: string }).name.split('.').pop()!;
@@ -111,6 +112,15 @@ function startAdapter(options?: Partial<utils.AdapterOptions>): ioBroker.Adapter
                     }
                     break;
 
+                case 'getStateUsages':
+                    // admin asks where the rules use states (common.supportedMessages.stateUsages)
+                    if (obj.callback) {
+                        void readStateUsages(obj.message).then(answer =>
+                            adapter.sendTo(obj.from, obj.command, answer, obj.callback),
+                        );
+                    }
+                    break;
+
                 default:
                     adapter.log.warn(`Unknown command: ${obj.command}`);
                     break;
@@ -127,6 +137,23 @@ function startAdapter(options?: Partial<utils.AdapterOptions>): ioBroker.Adapter
     });
 
     return adapter;
+}
+
+/**
+ * Which states the rules and the settings use, for admin. The configuration is read from the instance object: the
+ * running rules are changed in place (`findMatched` parses their keywords).
+ *
+ * @param message `{ids?, lang?}`: only the usages of these IDs, the texts in this language
+ */
+async function readStateUsages(message: unknown): Promise<StateUsagesAnswer> {
+    try {
+        const obj = await adapter.getForeignObjectAsync(`system.adapter.${adapter.namespace}`);
+        return getStateUsages(message, obj?.native || adapter.config, adapter.namespace);
+    } catch (e) {
+        const error = e instanceof Error ? e.message : String(e);
+        adapter.log.warn(`Cannot collect the state usages: ${error}`);
+        return { version: 1, usages: [], error };
+    }
 }
 
 function sayIt(text?: string | null): void {
