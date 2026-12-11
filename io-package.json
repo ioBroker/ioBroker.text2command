@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "text2command",
-    "version": "5.0.3",
+    "version": "5.0.4",
     "news": {
+      "5.0.4": {
+        "en": "admin shows where the rules use states (message `getStateUsages`)",
+        "de": "Admin zeigt, wo die Regeln Staaten verwenden (Meldung `getStateUsages`)",
+        "ru": "admin показывает, где правила используют состояния (сообщение `getStateUsages`)",
+        "pt": "admin mostra onde as regras usam estados (getStateUsages`)",
+        "nl": "admin laat zien waar de regels statussen gebruiken (bericht `GetStateUsAges`)",
+        "fr": "admin indique l'état des règles (message « GetStateUsages »)",
+        "it": "admin mostra dove le regole usano gli stati (getStateUsages`)",
+        "es": "admin muestra dónde usan los estados las reglas (mensaje `GetStateUsages`)",
+        "pl": "admin pokazuje, gdzie reguły używają stanów (komunikat `GetStateUsages`)",
+        "uk": "адміністратор показує, де правила використовують стани (повідомлення `getStateUsages`)",
+        "zh-cn": "管理员显示规则使用状态的位置（消息 `getStateUsages`）"
+      },
       "5.0.3": {
         "en": "Blinds command finds enum.functions with all supported names (e.g. rollladen, shutter), not only blinds (#264)\nRooms nested in floors (enum subgroups) are now supported by blinds and function rules (#287)\nFixed blank admin page after creating a rule when an unsaved rule was deleted before (#303)\nEmpty answer from external processor falls back to rules again; timeout warning only on real timeout (#150, #439)\nFixed clearing of object IDs in rule editor (#286)\nAnswers formatted for Telegram (HTML, Markdown, MarkdownV2) are no longer split at \"/\" (#104)",
         "de": "Der Rollladen-Befehl findet enum.functions jetzt unter allen unterstützten Namen (z. B. rollladen, shutter), nicht nur unter blinds (#264)\nRäume, die in Etagen verschachtelt sind (Enum-Untergruppen), werden jetzt von den Regeln für Rollläden und Funktionen gefunden (#287)\nLeere Admin-Seite nach dem Anlegen einer Regel behoben, wenn vorher eine ungespeicherte Regel gelöscht wurde (#303)\nBei leerer Antwort des externen Prozessors werden wieder die Regeln verwendet; Timeout-Warnung nur noch bei echtem Timeout (#150, #439)\nLöschen von Objekt-IDs im Regeleditor behoben (#286)\nFür Telegram formatierte Antworten (HTML, Markdown, MarkdownV2) werden nicht mehr an \"/\" aufgeteilt (#104)",
@@ -80,19 +93,6 @@
         "pl": "Kwalifikacja GUI",
         "uk": "Правильний інтерфейс",
         "zh-cn": "更正"
-      },
-      "3.0.2": {
-        "en": "Corrected link from admin",
-        "de": "Korrigierter Link von admin",
-        "ru": "Исправлена ссылка от админ",
-        "pt": "Link corrigido de admin",
-        "nl": "Vertaling:",
-        "fr": "Lien corrigé de l'administrateur",
-        "it": "Collegamento corretto da admin",
-        "es": "Enlace corregido de admin",
-        "pl": "Poprawne połączenie z adminem",
-        "uk": "Виправлено посилання від адміністратора",
-        "zh-cn": "A. 来自专注的联系"
       }
     },
     "titleLang": {

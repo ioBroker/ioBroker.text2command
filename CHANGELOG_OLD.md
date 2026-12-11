@@ -1,4 +1,8 @@
 # Older changes
+## 4.0.0 (2025-11-03)
+* (bluefox) GUI was updated to vite
+* (bluefox) Minimal nodejs version is 20.x
+
 ## 3.0.3 (2023-12-18)
 * (bluefox) Corrected GUI
 
