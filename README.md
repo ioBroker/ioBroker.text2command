@@ -267,6 +267,9 @@ If activated so by every command (no matter if the request came via state or sen
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Sentry no longer sends a session on every page load of the settings, only errors are reported
+
 ### 5.0.4 (2026-12-11)
 * (@GermanBluefox) admin shows where the rules use states (message `getStateUsages`)
 
