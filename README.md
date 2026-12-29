@@ -267,7 +267,7 @@ If activated so by every command (no matter if the request came via state or sen
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 5.0.5 (2026-12-29)
 * (@GermanBluefox) Sentry no longer sends a session on every page load of the settings, only errors are reported
 
 ### 5.0.4 (2026-12-11)
@@ -287,10 +287,6 @@ If activated so by every command (no matter if the request came via state or sen
 ### 5.0.1 (2026-10-14)
 * (iobroker-bot) Adapter requires node.js >= 22 now.
 * (@GermanBluefox) Admin 7.6.20+ is required. Added Ukrainian translations. Older changelog entries are moved to CHANGELOG_OLD.md
-
-### 5.0.0 (2026-08-07)
-* (@GermanBluefox) Minimal nodejs version is 22.x
-* (@GermanBluefox) Migrated to React 19
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

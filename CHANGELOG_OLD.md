@@ -1,4 +1,8 @@
 # Older changes
+## 5.0.0 (2026-08-07)
+* (@GermanBluefox) Minimal nodejs version is 22.x
+* (@GermanBluefox) Migrated to React 19
+
 ## 4.0.0 (2025-11-03)
 * (bluefox) GUI was updated to vite
 * (bluefox) Minimal nodejs version is 20.x
