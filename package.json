@@ -31,7 +31,7 @@
     "@iobroker/types": "^7.2.5",
     "@tsconfig/node22": "^22.0.7",
     "@types/node": "^22.20.5",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   },
   "bugs": {
