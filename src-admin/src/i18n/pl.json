@@ -6,7 +6,7 @@
     "Processor's id": "ID procesora",
     "Timeout for processor": "Limit czasu dla procesora",
     "Settings": "Ustawienia",
-    "Cancel": "Anulować",
+    "Cancel": "Odwołaj",
     "Test phrase": "Testowa fraza",
     "Argument": "Argument",
     "Confirmation text": "Tekst potwierdzający",
@@ -47,7 +47,7 @@
     "Do not answer \"I don't understand\" if no rules found": "Nie odpowiadaj „Nie rozumiem”, jeśli nie znaleziono żadnych reguł",
     "Convert 0/1 to false/true": "Konwertuj 0/1 na fałsz/prawdę",
     "unsaved": "niezapisany",
-    "Apply": "Zastosuj",
+    "Apply": "Zastosować",
     "Apply and save": "Zastosuj i zapisz",
     "Create": "Tworzyć",
     "Copy": "Kopiuj"
