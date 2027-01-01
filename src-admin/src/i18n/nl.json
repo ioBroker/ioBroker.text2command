@@ -6,7 +6,7 @@
     "Processor's id": "Verwerker ID",
     "Timeout for processor": "Time-out voor processor",
     "Settings": "Instellingen",
-    "Cancel": "Annuleren",
+    "Cancel": "Annuleer",
     "Test phrase": "Testzin",
     "Argument": "Argument",
     "Confirmation text": "Bevestigingstekst",
@@ -47,7 +47,7 @@
     "Do not answer \"I don't understand\" if no rules found": "Antwoord niet \"Ik begrijp het niet\" als er geen regels zijn gevonden",
     "Convert 0/1 to false/true": "Converteer 0/1 naar false/true",
     "unsaved": "niet opgeslagen",
-    "Apply": "Toepassen",
+    "Apply": "Van toepassing zijn",
     "Apply and save": "Toepassen en opslaan",
     "Create": "Creëren",
     "Copy": "Kopiëren"
