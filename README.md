@@ -17,7 +17,7 @@ This adapter makes no sense to be activated standalone. It should be used with o
 ## Usage
 To execute command, write state **`text2command.<INSTANCE>.text`** with sentence. You will always get the answer in `text2command.<INSTANCE>.response`.
 
-If you define **Answer to ID**, the answer will be written in this ID too. This is required for e.g. to realise the voice acknowledges.
+If you define **Answer in ID**, the answer will be written in this ID too. This is required for e.g. to realise the voice acknowledges.
 
 You can send a message via `sendTo` from `javascript`. The answer will come in the message back:
 
@@ -225,7 +225,7 @@ Additionally, you can get time until now by `{hm-rpc.0.light.STATE.lc;dateinterv
 
 ## External rules with `javascript`
 There is a possibility to use `javascript` engine to process commands in `text2command`.
-To do that, you must specify some state in "Processor state ID" (Advanced settings) and to listen to this state in some JS or Blockly script.
+To do that, you must specify some state in "Processor state ID" (settings dialog) and to listen to this state in some JS or Blockly script.
 You can create some state manually in admin or in script. Processing script can look like this one:
 
 ```js
@@ -255,8 +255,8 @@ Set in settings of `text2command` **Processor state ID** as *`javascript.0.textP
 
 The first, the command will be processed with your `javascript`, and if `javascript` answers with '' or not answer in predefined time (1 second by default) the command will be processed by rules.
 
-### Option: Write to response by every command
-If activated so by every command (no matter if the request came via state or sendTo) the `text2command.X.response` will be written with the answer. 
+### Option: Always write the answer to "response" (also for sendTo)
+If activated, `text2command.X.response` is written with the answer of every command, no matter if the request came via state or sendTo. 
 
 ## ToDo
 - in Russian, male and female answers.
@@ -267,6 +267,11 @@ If activated so by every command (no matter if the request came via state or sen
 -->
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+
+- (@Apollon77) Revised all texts and the translations
+
 ### 5.0.5 (2026-12-29)
 * (@GermanBluefox) Sentry no longer sends a session on every page load of the settings, only errors are reported
 
