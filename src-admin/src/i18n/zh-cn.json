@@ -26,7 +26,7 @@
     "Refresh": "刷新",
     "Search rule": "搜索规则",
     "Create rule": "建立规则",
-    "Save": "节省",
+    "Save": "保存",
     "Do not interrupt processing": "不要中断处理",
     "Instance is not running": "实例未运行",
     "Create a new rule with a \"+\" on the left": "用左侧的“ +”创建一个新规则",
@@ -47,7 +47,7 @@
     "Do not answer \"I don't understand\" if no rules found": "如果没有找到规则，不要回答“我不明白”",
     "Convert 0/1 to false/true": "将 0/1 转换为假/真",
     "unsaved": "未保存",
-    "Apply": "申请",
+    "Apply": "应用",
     "Apply and save": "应用并保存",
     "Create": "创造",
     "Copy": "复制"
