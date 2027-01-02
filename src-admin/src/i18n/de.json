@@ -40,7 +40,7 @@
     "Create new rule": "Neue Regel erstellen",
     "Copy rule": "Regel kopieren",
     "Please confirm or cancel changes before leaving": "Bitte vor dem Verlassen die Änderungen bestätigen oder verwerfen",
-    "You have changed rule": "Ungespeicherte Änderungen in Regel",
+    "You have changed rule": "Nicht gespeicherte Änderungen an der Regel",
     "Save and go": "Speichern und fortfahren",
     "Don't save and go": "Ohne Speichern fortfahren",
     "Do not answer \"I don't understand\" if no rules found": "Nicht mit „Ich verstehe nicht“ antworten, wenn keine Regel passt",
